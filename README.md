@@ -8,13 +8,19 @@
 
 ---
 
-## Download Latest Android APK (v6.0)
+## Download Latest Android APK (v8.0)
 
-- **[Download MileHunters.apk (v6.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
+- **[Download MileHunters.apk (v8.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
+- **[Cloudflare Download Page](https://mile-hunters.pages.dev)** • **[GitHub Pages](https://rifaas07.github.io/mile-hunters/)**
 
 ---
 
-## Features (v6.0)
+## Features (v8.0)
+
+- **3 Modes: Walk / Jog / Run + Live Animated Character:** Visible animated motion figure switches smoothly between Walk, Jog, and Run automatically by step speed (cadence).
+- **Selectable Daily Step Target & Auto Calories:** Pick your own daily target (`3K / 5K / 7.5K / 10K / 12.5K / 15K`) and see exact auto-calculated Walk, Jog & Run calories.
+- **Park & Abs Workouts + Looping Demo Videos:** Prominent Home shortcut opens Park & Abs workouts with a looping offline demo animation for each exercise + 1-tap full YouTube form demo.
+- **Bottle-Based Smart Water Coaching:** Choose your bottle size (`500ml / 1L / 1.5L / 2L`) — app checks workout mins & outdoor temp (°C) and tells you exact sipping advice with scheduled Android alerts.
 
 - **Live Step Counter & Auto Walk ↔ Run Switch:** Uses your phone's accelerometer sensor with height-based stride length calculation and automatic Walk/Run switching based on cadence (`steps/min`).
 - **Live GPS Location & Route Map:** Real-time GPS tracking, reverse-geocoded place names (OpenStreetMap), route polyline preview, and one-tap **View Map** (Google Maps).
