@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Rising sun -->
+  <circle cx="256" cy="240" r="108" fill="url(#sun)" opacity="0.96"/>
+  <!-- Dynamic horizon stripes -->
+  <path d="M96 312 Q256 268 416 312" fill="none" stroke="#0F172A" stroke-width="26" stroke-linecap="round"/>
+  <path d="M92 316 Q256 270 420 316" fill="none" stroke="url(#track)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M128 368 Q256 332 384 368" fill="none" stroke="#F97316" stroke-width="16" stroke-linecap="round"/>
+  <!-- Energetic upward stride chevron -->
+  <path d="M196 226 L246 176 L278 208 L328 156" fill="none" stroke="#0F172A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="328" cy="156" r="14" fill="#FFFFFF"/>
+</svg>

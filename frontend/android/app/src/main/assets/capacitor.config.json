@@ -1,0 +1,13 @@
+{
+	"appId": "com.morningstride.app",
+	"appName": "Mile Hunters",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"cleartext": true
+	},
+	"android": {
+		"allowMixedContent": true,
+		"backgroundColor": "#0B1120"
+	}
+}

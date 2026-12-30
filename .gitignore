@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+.env
+.env.local
+.DS_Store
+Thumbs.db
+frontend/android/app/build/
+frontend/android/.gradle/
+frontend/ios/
+coverage/
+*.log

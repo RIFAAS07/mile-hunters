@@ -1,0 +1,17 @@
+{
+  "name": "morning-stride",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first Morning Walking & Running tracker with SQLite database, smart predictions, PWA & Android APK support.",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:backend && npm run build:frontend",
+    "start": "npm --prefix backend run start",
+    "apk:sync": "npm --prefix frontend run build && npm --prefix frontend exec cap sync android",
+    "apk:open": "npm --prefix frontend exec cap open android"
+  }
+}
