@@ -8,14 +8,17 @@
 
 ---
 
-## Download Latest Android APK (v9.0)
+## Download Latest Android APK (v10.0)
 
-- **[Download MileHunters.apk (v9.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
+- **[Download MileHunters.apk (v10.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
 - **[Cloudflare Download Page](https://mile-hunters.pages.dev)** • **[GitHub Pages](https://rifaas07.github.io/mile-hunters/)**
 
 ---
 
-## Features (v9.0)
+## Features (v10.0)
+
+- **Live Playable Songs Inside Mile Hunters:** Instant search for Tamil, Anirudh, A.R. Rahman, Yuvan, Ilaiyaraaja & Workout hits (plus offline full-length MP3s & in-app YouTube/Spotify embeds) — keeps playing in the mini-player while walking/jogging/running!
+- **Smart Music App Detection:** Automatically excludes `ReVanced Manager` / `MicroG`, supports `Joytify`, and auto-detects or 1-tap links modded blue `"M"` `YT Music` apps.
 
 - **6 Realistic Human Demo Workouts:** Park, Abs & Core, Legs & Glutes, Upper Body, Fat Burn HIIT, and Warm-Up & Stretch — shaded human trainer figure with target muscle glow & Beginner/Moderate/Pro levels.
 - **In-App Music Player & Smart YT Music Launcher:** Plays YouTube, Spotify, SoundCloud, and MP3 links right inside Mile Hunters, plus auto-detects & 1-tap links custom/modded blue `"M"` YT Music apps.
