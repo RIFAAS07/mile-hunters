@@ -8,14 +8,17 @@
 
 ---
 
-## Download Latest Android APK (v8.0)
+## Download Latest Android APK (v9.0)
 
-- **[Download MileHunters.apk (v8.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
+- **[Download MileHunters.apk (v9.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
 - **[Cloudflare Download Page](https://mile-hunters.pages.dev)** • **[GitHub Pages](https://rifaas07.github.io/mile-hunters/)**
 
 ---
 
-## Features (v8.0)
+## Features (v9.0)
+
+- **6 Realistic Human Demo Workouts:** Park, Abs & Core, Legs & Glutes, Upper Body, Fat Burn HIIT, and Warm-Up & Stretch — shaded human trainer figure with target muscle glow & Beginner/Moderate/Pro levels.
+- **In-App Music Player & Smart YT Music Launcher:** Plays YouTube, Spotify, SoundCloud, and MP3 links right inside Mile Hunters, plus auto-detects & 1-tap links custom/modded blue `"M"` YT Music apps.
 
 - **3 Modes: Walk / Jog / Run + Live Animated Character:** Visible animated motion figure switches smoothly between Walk, Jog, and Run automatically by step speed (cadence).
 - **Selectable Daily Step Target & Auto Calories:** Pick your own daily target (`3K / 5K / 7.5K / 10K / 12.5K / 15K`) and see exact auto-calculated Walk, Jog & Run calories.
