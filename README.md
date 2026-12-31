@@ -8,14 +8,16 @@
 
 ---
 
-## Download Latest Android APK (v11.0)
+## Download Latest Android APK (v12.0)
 
-- **[Download MileHunters.apk (v11.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
+- **[Download MileHunters.apk (v12.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
 - **[Cloudflare Download Page](https://mile-hunters.pages.dev)** • **[GitHub Pages](https://rifaas07.github.io/mile-hunters/)**
 
 ---
 
-## Features (v11.0)
+## Features (v12.0)
+
+- **Accurate Filtered Step Detection & SQLite Persistence:** Low-pass gravity filter + moving average + dynamic peak threshold + mode-specific debounce (`400ms` Walk / `320ms` Jog / `250ms` Run), height-based stride math (`0.415 / 0.55 / 0.70`, fallbacks `0.76m / 1.05m / 1.35m`), `POST /api/activities` with duplicate-save protection (`client_request_id`), `GET /api/steps/today`, optimistic UI update, and Walking + Jogging + Running = Total breakdown card.
 
 - **Strava-Style Visual Workout Hub (`Muscle & Definition`):** 6 crisp flat-vector human workout illustrations on sleek `#000000` dark cards (`Park`, `Abs & Core`, `Legs & Glutes`, `Upper Body`, `Fat Burn HIIT`, `Warm-Up & Stretch`) — all FREE & unlocked offline!
 
