@@ -8,14 +8,17 @@
 
 ---
 
-## Download Latest Android APK (v13.0)
+## Download Latest Android APK (v14.0)
 
-- **[Download MileHunters.apk (v13.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
+- **[Download MileHunters.apk (v14.0)](https://github.com/RIFAAS07/mile-hunters/releases/latest/download/MileHunters.apk)** *(Android 5.1+)*
 - **[Cloudflare Download Page](https://mile-hunters.pages.dev)** • **[GitHub Pages](https://rifaas07.github.io/mile-hunters/)**
 
 ---
 
-## Features (v13.0)
+## Features (v14.0)
+
+- **Easy Visual Water Guide (Children to Elders):** Glass icons filling visually, simple 3-step taps (`30m–2hrs` • `½L–2L bottle` • `😊 Normal / 😓 Sweat / 🥵 Hot`), bottle refill count, giant `+1 Glass` / `+1 Bottle` buttons, and **`🔊 Listen`** voice readout!
+- **Dark Rounded Steps Chart (`Day | Week | Month | Year`):** Shows `Avg`, `Total`, dashed orange goal line, stars on goal days, green `Best` bar, and crisp white `Today` bar.
 
 - **Accurate GPS Distance (km):** Tight outdoor GPS filtering (`<= 35m` accuracy), anchor advancement only on real movement (`>= 6m`), and mode-specific speed caps (`3.2 m/s` Walk / `5.2 m/s` Jog / `8.5 m/s` Run) so slow walks never drop distance and indoor drift adds zero fake km.
 
